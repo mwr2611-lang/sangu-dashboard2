@@ -1,0 +1,300 @@
+/* =======================================
+   1. GLOBAL & CORE LAYOUT STYLING
+   ======================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #1f2937;
+    color: white;
+    padding: 30px;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    padding: 12px 0;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: #60a5fa;
+}
+
+.content {
+    flex: 1;
+    padding: 35px;
+}
+
+.header {
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* =======================================
+   2. DASHBOARD MAIN CARDS (BAWAAN AMAN)
+   ======================================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.card h3 {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #2563eb;
+}
+
+.main-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    height: 70px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-weight: bold;
+}
+
+#clock {
+    color: #2563eb;
+}
+
+#bot-status {
+    color: green;
+}
+
+/* =======================================
+   3. TICKET PAGE SUMMARY CARD (MENYAMPING RAPI)
+   ======================================= */
+.ticket-summary {
+    display: flex !important;
+    gap: 20px !important;
+    margin: 25px 0 !important;
+    flex-wrap: wrap !important; /* Otomatis turun baris jika layar HP kecil */
+}
+
+.summary-card {
+    flex: 1 !important;
+    min-width: 200px !important; /* Batas minimal lebar agar card tidak gepeng */
+    background: #fff !important;
+    border-radius: 10px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08) !important;
+    text-align: center !important;
+}
+
+.summary-card h3 {
+    font-size: 15px !important;
+    color: #666 !important;
+    margin-bottom: 10px !important;
+}
+
+.summary-card span {
+    font-size: 30px !important;
+    font-weight: bold !important;
+    color: #2563eb !important;
+}
+
+/* =======================================
+   4. TICKET TABLE LAYOUT (DIJAGA ASLI)
+   ======================================= */
+.ticket-table {
+    margin-top: 25px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.ticket-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ticket-table th {
+    background: #2563eb;
+    color: #fff;
+    padding: 15px;
+    text-align: left;
+}
+
+.ticket-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.ticket-table tr:hover {
+    background: #f7f9fc;
+}
+
+/* ==========================================================
+   ADVANCED CYBERPUNK FUTURISTIC TOPBAR INTERFACE STYLING
+   ========================================================== */
+
+.topbar-right {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+}
+
+/* ==========================================
+   PANEL JAM DIGITAL CANGGIH
+   ========================================== */
+.advanced-clock-panel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: #1e293b !important; /* Latar belakang gelap kontras */
+    padding: 6px 14px !important;
+    border-radius: 8px !important; /* Kotak tajam bersudut halus modern */
+    border: 1px solid #0284c7 !important; /* Border biru neon */
+    box-shadow: 0 0 10px rgba(2, 132, 199, 0.25) !important; /* Efek pendaran neon biru */
+    height: 38px !important;
+}
+
+/* Label Kecil Penanda Sistem Komputer */
+.clock-matrix-icon {
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    color: #0284c7 !important;
+    background: rgba(2, 132, 199, 0.15);
+    padding: 2px 5px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+/* Efek Berkedip Halus Label */
+.matrix-blink {
+    animation: sys-blink 1s infinite alternate;
+}
+
+/* Tipografi Angka Jam Digital Cyber/Sci-Fi */
+#clock {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #38bdf8 !important; /* Warna biru cyan menyala */
+    font-family: 'Consolas', 'Courier New', monospace !important; /* Font bergaya baris kode */
+    text-shadow: 0 0 8px rgba(56, 189, 248, 0.6) !important; /* Efek menyala angka jam */
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   PANEL INDIKATOR STATUS BOT (GAYA RADAR)
+   ========================================== */
+.advanced-status-badge {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: #1e293b !important;
+    padding: 6px 14px !important;
+    border-radius: 8px !important;
+    border: 1px solid #059669 !important; /* Border hijau neon */
+    box-shadow: 0 0 10px rgba(5, 150, 105, 0.25) !important; /* Efek pendaran neon hijau */
+    height: 38px !important;
+}
+
+#bot-status {
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    color: #34d399 !important; /* Hijau zamrud menyala */
+    text-shadow: 0 0 8px rgba(52, 211, 153, 0.5) !important;
+    letter-spacing: 0.5px;
+}
+
+/* Komponen Efek Animasi Radar */
+.radar-container {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.radar-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+/* Gelombang Radar yang Terus Menyebar Keluar */
+.radar-pulse {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: transparent;
+    border: 2px solid #10b981;
+    border-radius: 50%;
+    z-index: 1;
+    opacity: 1;
+    animation: sonar-wave 1.5s infinite linear;
+}
+
+/* ==========================================
+   KEYFRAMES ANIMASI GRAFIS
+   ========================================== */
+@keyframes sys-blink {
+    0% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+@keyframes sonar-wave {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(3.2);
+        opacity: 0;
+    }
+}
